@@ -7,7 +7,7 @@ This is a repository for the Laravel assignment
 - Download the folder or clone the repository using
 
 ```bash
-git clone https://github.com/LeoVigin/laravel.git
+git clone https://github.com/LeoVigin/laravel-api.git
 ```
 
 - Open the project in any local development server
